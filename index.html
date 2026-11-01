@@ -106,7 +106,7 @@ section{padding:60px 0}
 
 <section id="proyectos"><div class="wrap">
 <h2>Proyectos</h2>
-<p class="intro">Un proyecto Full Stack propio con el código abierto en GitHub y mi trabajo principal: la web y la tienda online de Syros Maquinaria, una empresa de Sevilla que distribuye maquinaria y monta talleres de automoción llave en mano. El código de Syros es privado porque pertenece a la empresa; de esos proyectos enseño el resultado y cómo los hice.</p>
+<p class="intro">Dos proyectos propios con el código abierto en GitHub y mi trabajo principal: la web y la tienda online de Syros Maquinaria, una empresa de Sevilla que distribuye maquinaria y monta talleres de automoción llave en mano. El código de Syros es privado porque pertenece a la empresa; de esos proyectos enseño el resultado y cómo los hice.</p>
 
 <div class="proy inv">
 <div class="proy__img"><a href="https://github.com/davidmobe97/gestor-elevadores" target="_blank" rel="noopener"><img src="img/gestor_elevadores.png" alt="Panel del gestor de mantenimiento de elevadores hecho con .NET y Angular" loading="lazy" width="1366" height="820"></a></div>
@@ -125,6 +125,22 @@ section{padding:60px 0}
 </div></div>
 
 <div class="proy">
+<div class="proy__img"><a href="https://davidmobe97.github.io/almacenqr/" target="_blank" rel="noopener"><img src="img/almacenqr.jpg" alt="Tres pantallas de AlmacénQR en el móvil: inicio, preparación de un pedido y etiqueta QR de un producto nuevo" loading="lazy" width="1200" height="700"></a></div>
+<div>
+<span class="tag">PWA · JavaScript · Logística</span>
+<h3>AlmacénQR: gestión de almacén con códigos QR</h3>
+<p>Demo de un programa de gestión de almacén (SGA) para el móvil o la PDA del operario. Nace de una propuesta para una empresa de maquinaria que necesitaba controlar su stock por ubicaciones sin depender de un ERP caro.</p>
+<ul>
+<li>Preparación de pedidos con la ruta más corta: el operario escanea la estantería y el producto, y la app le avisa al momento si se equivoca de hueco o de referencia.</li>
+<li>Recepción de camiones contra el albarán (faltan/sobran), inventario a ciegas con ajustes y alta de productos con su etiqueta QR lista para imprimir.</li>
+<li>Lectura de QR con la cámara en directo (getUserMedia + jsQR), mapa del almacén, panel con gráfica y exportación a Excel.</li>
+<li>PWA instalable que funciona sin cobertura gracias a un service worker, y 9 tests de flujo con jsdom que se ejecutan en GitHub Actions.</li>
+</ul>
+<div class="chips"><span>JavaScript</span><span>PWA</span><span>Service Worker</span><span>HTML5 / CSS3</span><span>jsdom</span><span>GitHub Actions</span><span>UX móvil</span></div>
+<p style="margin-top:16px"><a class="link" href="https://davidmobe97.github.io/almacenqr/" target="_blank" rel="noopener">Probar la demo en el móvil →</a> &nbsp; <a class="link" href="https://github.com/davidmobe97/almacenqr" target="_blank" rel="noopener">Ver el código →</a></p>
+</div></div>
+
+<div class="proy inv">
 <div class="proy__img"><a href="https://syrosmaquinaria.com/producto/elevador-2-columnas-base-h-kn3245abpro/" target="_blank" rel="noopener"><img src="img/visor3d_ficha.jpg" alt="Ficha de producto con el elevador en 3D, con su rótulo y la huella con cotas en el suelo" loading="lazy" width="1175" height="689"></a></div>
 <div>
 <span class="tag">3D · IA · Realidad aumentada</span>
@@ -140,7 +156,7 @@ section{padding:60px 0}
 <p style="margin-top:16px"><a class="link" href="https://syrosmaquinaria.com/producto/elevador-2-columnas-base-h-kn3245abpro/" target="_blank" rel="noopener">Verlo en una ficha real →</a></p>
 </div></div>
 
-<div class="proy inv">
+<div class="proy">
 <div class="proy__img"><a href="https://syrosmaquinaria.com/configurador/" target="_blank" rel="noopener"><img src="img/configurador_taller.jpg" alt="Configurador de talleres con el plano acotado de una nave y sus elevadores" loading="lazy" width="1200" height="595"></a></div>
 <div>
 <span class="tag">JavaScript · SVG · PDF</span>
@@ -157,7 +173,7 @@ section{padding:60px 0}
 <p style="margin-top:16px"><a class="link" href="https://syrosmaquinaria.com/configurador/" target="_blank" rel="noopener">Probar el configurador →</a></p>
 </div></div>
 
-<div class="proy">
+<div class="proy inv">
 <div class="proy__img"><img src="img/web_home.jpg" alt="Página de inicio de syrosmaquinaria.com" loading="lazy" width="1200" height="675"></div>
 <div>
 <span class="tag">WordPress · WooCommerce</span>
@@ -172,7 +188,7 @@ section{padding:60px 0}
 <a class="link" href="https://syrosmaquinaria.com" target="_blank" rel="noopener">Ver la web →</a>
 </div></div>
 
-<div class="proy inv">
+<div class="proy">
 <div class="proy__img"><img src="img/ficha_producto.jpg" alt="Ficha de producto rediseñada con la estética de la marca" loading="lazy" width="1200" height="554"></div>
 <div>
 <span class="tag">Diseño · UX · CSS</span>
@@ -186,7 +202,7 @@ section{padding:60px 0}
 <div class="chips"><span>PHP hooks</span><span>CSS</span><span>WooCommerce</span><span>Responsive</span></div>
 </div></div>
 
-<div class="proy">
+<div class="proy inv">
 <div class="proy__img"><img src="img/asistente_buscador.jpg" alt="Asistente de la web buscando una referencia OEM" loading="lazy" width="1200" height="554"></div>
 <div>
 <span class="tag">JavaScript · API REST</span>
@@ -200,7 +216,7 @@ section{padding:60px 0}
 <div class="chips"><span>JavaScript</span><span>WP REST API</span><span>WooCommerce Store API</span><span>GA4</span></div>
 </div></div>
 
-<div class="proy inv">
+<div class="proy">
 <div class="proy__img"><img src="img/asistente_taller.jpg" alt="Recorrido del asistente para montar un taller" loading="lazy" width="1200" height="554"></div>
 <div>
 <span class="tag">SEO técnico · Automatización</span>
@@ -215,7 +231,7 @@ section{padding:60px 0}
 <div class="chips"><span>Search Console</span><span>Schema.org</span><span>SQL</span><span>REST API</span></div>
 </div></div>
 
-<div class="proy">
+<div class="proy inv">
 <div class="proy__img"><img src="img/pagespeed_syros.jpg" alt="Informe de PageSpeed Insights de syrosmaquinaria.com: 97 en rendimiento y 100 en accesibilidad, prácticas recomendadas y SEO" loading="lazy" width="1200" height="977"></div>
 <div>
 <span class="tag">Rendimiento · Core Web Vitals</span>
@@ -230,7 +246,7 @@ section{padding:60px 0}
 <div class="chips"><span>PageSpeed</span><span>Lighthouse</span><span>Core Web Vitals</span><span>LiteSpeed Cache</span><span>Accesibilidad</span><span>SEO</span></div>
 </div></div>
 
-<div class="proy inv">
+<div class="proy">
 <div class="proy__img"><div class="tira">
 <img src="img/video3d_taller_6.jpg" alt="Taller virtual con elevador de dos columnas" loading="lazy">
 <img src="img/video3d_taller_40.jpg" alt="Furgoneta sobre elevador de cuatro columnas" loading="lazy">
@@ -248,7 +264,7 @@ section{padding:60px 0}
 <a class="link" href="https://github.com/davidmobe97/portfolio-syros-maquinaria" target="_blank" rel="noopener">Ver el detalle en GitHub →</a>
 </div></div>
 
-<div class="proy">
+<div class="proy inv">
 <div class="proy__img" style="background:#111827;border-radius:14px;padding:34px;color:#e5e7eb;font-family:Consolas,monospace;font-size:14px;line-height:1.7">
 <span style="color:#9ca3af">// Botón de ficha técnica en cada producto</span><br>
 add_action( <span style="color:#fca5a5">'woocommerce_single_product_summary'</span>,<br>
@@ -269,8 +285,8 @@ add_action( <span style="color:#fca5a5">'woocommerce_single_product_summary'</sp
 <div><h4>Web y CMS</h4><p>JavaScript · PHP · WordPress · WooCommerce · Elementor · API REST</p></div>
 <div><h4>SEO y analítica</h4><p>Google Search Console · Google Analytics 4 · SEO técnico · datos estructurados · redirecciones 301</p></div>
 <div><h4>.NET y back-end</h4><p>C# · .NET 10 · ASP.NET Core Web API · Entity Framework Core · JWT · xUnit · Java SE / EE · Spring · Hibernate</p></div>
-<div><h4>Front-end</h4><p>Angular · TypeScript · RxJS · HTML5 · CSS3 / SCSS · diseño responsive</p></div>
-<div><h4>Bases de datos y herramientas</h4><p>SQL · MySQL / MariaDB · SQLite · Oracle (PL/SQL) · Git · GitHub · Swagger / OpenAPI</p></div>
+<div><h4>Front-end</h4><p>Angular · TypeScript · RxJS · HTML5 · CSS3 / SCSS · diseño responsive · PWA (service worker, manifest)</p></div>
+<div><h4>Bases de datos y herramientas</h4><p>SQL · MySQL / MariaDB · SQLite · Oracle (PL/SQL) · Git · GitHub · GitHub Actions · Swagger / OpenAPI</p></div>
 <div><h4>3D y vídeo</h4><p>Blender · Python (bpy) · IA 3D en local (Hunyuan3D) · model-viewer · WebXR · Unreal Engine 5 · Remotion (React) · FFmpeg</p></div>
 </div>
 </div></section>
