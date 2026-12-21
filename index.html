@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>David Molero Berrocal · Técnico web</title>
-<meta name="description" content="Portfolio de David Molero Berrocal, desarrollador web en Sevilla: aplicaciones Full Stack con .NET y Angular, tiendas online con WordPress y WooCommerce, SEO técnico, automatización de catálogos y contenido 3D.">
-<meta property="og:title" content="David Molero Berrocal · Técnico web">
-<meta property="og:description" content="Tiendas online con WordPress y WooCommerce, SEO técnico, automatización y contenido 3D.">
+<title>David Molero Berrocal · Desarrollador Full Stack</title>
+<meta name="description" content="Portfolio de David Molero Berrocal, desarrollador Full Stack en Sevilla: JavaScript y TypeScript (Vue, React, Angular), APIs REST con PHP/Laravel y .NET, Docker, tiendas online y contenido 3D.">
+<meta property="og:title" content="David Molero Berrocal · Desarrollador Full Stack">
+<meta property="og:description" content="Aplicaciones web de la API a la pantalla: JavaScript, TypeScript, APIs REST y Docker.">
 <meta property="og:image" content="https://davidmobe97.github.io/img/ficha_producto.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23ff5a3c' text-anchor='middle'%3EDM%3C/text%3E%3C/svg%3E">
@@ -88,9 +88,9 @@ section{padding:60px 0}
 <ul><li><a href="#proyectos">Proyectos</a></li><li><a href="#tecnologias">Tecnologías</a></li><li><a href="#formacion">Formación</a></li><li><a href="#contacto">Contacto</a></li></ul></div></nav>
 
 <header><div class="wrap">
-<span class="kicker">Técnico web · Sevilla</span>
-<h1>Tiendas online que venden,<br>bien posicionadas y automatizadas.</h1>
-<p>Soy David Molero. Monto webs y tiendas con WordPress y WooCommerce, me encargo de su SEO técnico, automatizo catálogos de miles de productos y creo contenido 3D y vídeo para venderlos mejor.</p>
+<span class="kicker">Desarrollador Full Stack · Sevilla</span>
+<h1>Aplicaciones web,<br>de la API a la pantalla.</h1>
+<p>Soy David Molero, desarrollador Full Stack. Trabajo con JavaScript y TypeScript (Vue, React, Angular), APIs REST con PHP/Laravel y .NET, bases de datos SQL y Docker. He trabajado como desarrollador web en Dreamlove y llevo la web y el desarrollo de Syros Maquinaria.</p>
 <div class="btns">
 <a class="btn btn--acc" href="#proyectos">Ver proyectos</a>
 <a class="btn btn--ghost" href="CV_David_Molero_Berrocal.pdf" download>Descargar CV</a>
@@ -98,7 +98,7 @@ section{padding:60px 0}
 </div>
 <div class="datos">
 <div><strong>+2.600</strong><span>productos gestionados</span></div>
-<div><strong>2.143</strong><span>fichas enriquecidas de forma automática</span></div>
+<div><strong>+400</strong><span>pruebas automáticas en mis proyectos</span></div>
 <div><strong>97 · 100</strong><span>rendimiento y SEO en PageSpeed</span></div>
 <div><strong>560 h</strong><span>certificado IFCD0110</span></div>
 </div>
@@ -106,7 +106,45 @@ section{padding:60px 0}
 
 <section id="proyectos"><div class="wrap">
 <h2>Proyectos</h2>
-<p class="intro">Dos proyectos propios con el código abierto en GitHub y mi trabajo principal: la web y la tienda online de Syros Maquinaria, una empresa de Sevilla que distribuye maquinaria y monta talleres de automoción llave en mano. El código de Syros es privado porque pertenece a la empresa; de esos proyectos enseño el resultado y cómo los hice.</p>
+<p class="intro">Cuatro proyectos propios (dos en desarrollo, con el código privado y demo bajo petición, y dos con el código abierto en GitHub) y mi trabajo principal: la web y la tienda online de Syros Maquinaria, una empresa de Sevilla que distribuye maquinaria y monta talleres de automoción llave en mano. El código de Syros es privado porque pertenece a la empresa; de esos proyectos enseño el resultado y cómo los hice.</p>
+
+<div class="proy inv">
+<div class="proy__img"><img src="img/cubicaje.png" style="object-fit:contain;background:#fff;max-height:none" alt="Cubicaje: semirremolque cargado en 3D con europalets y elevadores, con barras de peso, suelo y volumen" loading="lazy" width="1180" height="821"></div>
+<div>
+<span class="tag">En desarrollo · React · Three.js · API REST</span>
+<h3>Cubicaje de camiones en 3D</h3>
+<p>Aplicación web que calcula cómo cargar la mercancía en el vehículo y lo enseña en 3D, pensada para usarla en una tablet en el muelle de carga. Está en desarrollo.</p>
+<ul>
+<li>Furgonetas, camiones, tráileres y contenedores, con «Elígeme el vehículo» (el más pequeño donde cabe todo) y carga paso a paso.</li>
+<li>Reparto del peso por ejes, reglas de apilado, carga suelta por volumen y piezas con forma de cilindro, L o T.</li>
+<li>Catálogo de artículos por cliente con importación desde Excel y CSV, y hoja de carga en PDF para el conductor.</li>
+<li>API REST v1 en Cloudflare Workers con base de datos D1, documentada, y un motor de cálculo en TypeScript puro con más de 130 pruebas automáticas.</li>
+</ul>
+<div class="chips"><span>React</span><span>TypeScript</span><span>Three.js</span><span>Vite</span><span>Cloudflare Workers</span><span>D1 (SQLite)</span><span>API REST</span></div>
+<p style="margin-top:16px;color:var(--mute);font-size:14.5px">Código privado · demo bajo petición</p>
+</div></div>
+
+<div class="proy">
+<div class="proy__img" style="background:#111827;border-radius:14px;padding:34px;color:#e5e7eb;font-family:Consolas,monospace;font-size:14px;line-height:1.8">
+<span style="color:#9ca3af">-- Cada empresa solo ve sus datos (PostgreSQL RLS)</span><br>
+CREATE POLICY <span style="color:#fca5a5">aislamiento_empresa</span> ON productos<br>
+&nbsp;&nbsp;USING (empresa_id = current_setting(<span style="color:#fca5a5">'app.empresa'</span>)::uuid);<br><br>
+<span style="color:#9ca3af">-- Stack</span><br>
+Laravel 13 · PHP 8.4 · PostgreSQL 18 · Redis<br>Meilisearch · Vue 3 · Docker · OpenAPI
+</div>
+<div>
+<span class="tag">En desarrollo · Laravel · Vue 3 · Docker</span>
+<h3>Syros Nova ERP: ERP multiempresa</h3>
+<p>ERP en la nube para distribuidores, con varias empresas en la misma instalación y los datos de cada una aislados. Está en desarrollo.</p>
+<ul>
+<li>API en Laravel 13 sobre PostgreSQL 18 con seguridad por filas, Redis, Meilisearch y almacenamiento S3, todo en contenedores Docker.</li>
+<li>Panel en Vue 3 con usuarios, roles y permisos, inicio de sesión con 2FA, tokens de API, auditoría y documentación OpenAPI.</li>
+<li>Catálogo, almacén con lotes, series y reservas, clientes, catálogos comerciales, impuestos por país y tarifas; importación y exportación de Excel y CSV.</li>
+<li>Más de 280 pruebas automáticas de API y más de 110 pasos de pruebas de extremo a extremo en el navegador.</li>
+</ul>
+<div class="chips"><span>PHP</span><span>Laravel</span><span>PostgreSQL</span><span>Vue 3</span><span>Docker</span><span>Redis</span><span>OpenAPI</span></div>
+<p style="margin-top:16px;color:var(--mute);font-size:14.5px">Código privado · demo bajo petición</p>
+</div></div>
 
 <div class="proy inv">
 <div class="proy__img"><a href="https://github.com/davidmobe97/gestor-elevadores" target="_blank" rel="noopener"><img src="img/gestor_elevadores.png" alt="Panel del gestor de mantenimiento de elevadores hecho con .NET y Angular" loading="lazy" width="1366" height="820"></a></div>
@@ -282,26 +320,29 @@ add_action( <span style="color:#fca5a5">'woocommerce_single_product_summary'</sp
 <h2>Tecnologías</h2>
 <p class="intro">Lo que uso en el día a día y lo que he estudiado.</p>
 <div class="tec">
-<div><h4>Web y CMS</h4><p>JavaScript · PHP · WordPress · WooCommerce · Elementor · API REST</p></div>
+<div><h4>Web y CMS</h4><p>JavaScript · PHP · Laravel · WordPress · WooCommerce · Shopify · API REST</p></div>
 <div><h4>SEO y analítica</h4><p>Google Search Console · Google Analytics 4 · SEO técnico · datos estructurados · redirecciones 301</p></div>
 <div><h4>.NET y back-end</h4><p>C# · .NET 10 · ASP.NET Core Web API · Entity Framework Core · JWT · xUnit · Java SE / EE · Spring · Hibernate</p></div>
-<div><h4>Front-end</h4><p>Angular · TypeScript · RxJS · HTML5 · CSS3 / SCSS · diseño responsive · PWA (service worker, manifest)</p></div>
-<div><h4>Bases de datos y herramientas</h4><p>SQL · MySQL / MariaDB · SQLite · Oracle (PL/SQL) · Git · GitHub · GitHub Actions · Swagger / OpenAPI</p></div>
+<div><h4>Front-end</h4><p>Vue 3 · React · Angular · TypeScript · Three.js · RxJS · HTML5 · CSS3 / SCSS · diseño responsive · PWA (service worker, manifest)</p></div>
+<div><h4>Bases de datos y herramientas</h4><p>SQL · PostgreSQL · MySQL / MariaDB · SQLite · Oracle (PL/SQL) · Redis · Docker · Cloudflare Workers · Git · GitHub Actions · Swagger / OpenAPI</p></div>
 <div><h4>3D y vídeo</h4><p>Blender · Python (bpy) · IA 3D en local (Hunyuan3D) · model-viewer · WebXR · Unreal Engine 5 · Remotion (React) · FFmpeg</p></div>
 </div>
 </div></section>
 
 <section id="formacion"><div class="wrap">
 <h2>Formación</h2>
-<p class="intro">Mi formación en web, junto a mi experiencia como electromecánico, que me da una visión práctica de lo que necesita un taller.</p>
+<p class="intro">Formación oficial en desarrollo web, Java y bases de datos.</p>
 <div class="form">
-<div><strong>IFCD0110 · Confección y Publicación de Páginas Web</strong><span>Certificado de Profesionalidad, nivel 2 · 560 horas</span></div></div>
+<div><strong>IFCD0110 · Confección y Publicación de Páginas Web</strong><span>Certificado de Profesionalidad, nivel 2 · 560 horas</span></div>
+<div><strong>Java SE 8 (Oracle) y Java EE con Spring e Hibernate</strong><span>360 horas</span></div>
+<div><strong>Administración de Bases de Datos Oracle</strong><span>Nivel 3 · 200 horas</span></div>
+<div><strong>Inglés B2</strong><span>Certificado oficial Cambridge English (ESOL)</span></div></div>
 <p style="margin-top:22px"><a class="link" href="CV_David_Molero_Berrocal.pdf" download>Descargar el CV completo (PDF) →</a></p>
 </div></section>
 
 <section id="contacto" class="contacto"><div class="wrap">
 <h2>¿Hablamos?</h2>
-<p>Si buscas a alguien para tu web, tu tienda online o tu catálogo, escríbeme.</p>
+<p>Si buscas un desarrollador para tu equipo o tu proyecto, escríbeme.</p>
 <div class="btns">
 <a class="btn btn--acc" href="mailto:davidmobe97@gmail.com">davidmobe97@gmail.com</a>
 <a class="btn btn--ghost" href="https://www.linkedin.com/in/david-molero-berrocal" target="_blank" rel="noopener">LinkedIn</a>
